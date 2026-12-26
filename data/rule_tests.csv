@@ -1,0 +1,8 @@
+test,description,places,passes,consequence
+limits,"limits on signal and agreement alone, places near the targets",90000,0,limits kept
+trial,places around numbered asteroids,,2,"accepted were a linear flaw on E425 in line with a compact mark on O425 and the halo of a star of magnitude 16; added after this were the test of the shape for long trails, the comparison of the blue image with other years, the limit on the brightness on the blue plate, the wider margins around stars and the blank fields around numbered asteroids"
+first shape,"first form of the test of the shape, which compared signals, on numbered asteroids",,,"bright asteroids rejected; replaced by the comparison of least-squares fits"
+shape,"test of the shape on the numbered asteroids of E9 and O10, trails of any length",10,4,"shape tested from a length of 10 arcsec on, and always on single plates"
+signal,least signal of 7 and of 6 on single plates,30000,0,least signal lowered from 7 to 6
+flaws,rule without the test of the shape on ST416,33000,18,accepted were compact flaws only; test of the shape kept for single plates
+looped mark,"complete rule of the search on a grid of 3 arcsec within 1 arcmin of a looped mark on ST416 at 08 58 18 +26 26.6, 2.2 deg east of Didymos",727,5,"accepted with signals of 7.2 to 10.9; looked at after the search and the rule left as it was; with the brightness from a fit, as in verify.py, the mark is 1.1 to 1.5 mag too faint"

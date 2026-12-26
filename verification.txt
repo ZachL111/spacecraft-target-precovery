@@ -1,0 +1,101 @@
+Section 2. Asteroids and plates
+  [PASS] recorded: 49 asteroids compared, 5 searched for on older plates, 4 on 11 more that were not searched
+  [PASS] start of 11 exposures: Pacific Standard Time of the catalogue of 1960 plus 8 h
+  [PASS] list of the archive: one day early for E425, O425, E1206, O1206, E314, O314, O1163
+  [PASS] list of the archive: starting times otherwise within 12 s
+  [PASS] 7 to 11 numbered asteroids on each of the nine plates on the adopted night
+  [PASS] motion of the targets in one day: 4 to 30 arcmin
+  [PASS] clock offsets from the numbered asteroids: at most 0.55 min, on E314 -1.8 +- 0.8 min
+  [PASS] cut-outs of 10 arcmin (targets) and 3 arcmin (numbered asteroids), pixels of 1.0 or 1.7 arcsec
+  [PASS] recorded plate solutions: 30 to 71 Gaia stars, scatter 0.08 to 0.17 arcsec
+  [PASS] stars measured again in the cut-outs: mean offsets of at most 0.08 arcsec
+
+Section 3. Search
+  [PASS] recorded: limits on signal and agreement alone, 0 of about 90,000 places pass; trial run, 2 pass
+  [PASS] recorded: test of the shape rejects 6 of 10 numbered asteroids on E9
+  [PASS] recorded: least signal of 7 or 6 on single plates, 0 of about 30,000 places pass
+  [PASS] 43 of 43 numbered asteroids on the nine plates pass, their brightness agrees within 0.6 mag
+  [PASS] 2152 blank places in the pictures of the targets, 0 pass
+  [PASS] recorded: 45,090 separate blank places in 97 fields, 0 pass
+  [PASS] 57 fields lie around numbered asteroids, the other 40 hold 30,657 places, at least 3357 for a night
+  [PASS] a rate of 1 in 1100 would have shown a pass in 19 of 20 such tests, 1 in 220 for all five nights
+
+Section 4. Results
+  [PASS] Rockox 1951: all conditions met
+  [PASS] Rockox 1954: all conditions met
+  [PASS] Leucus 1949: all conditions met
+  [PASS] Moza 1951: all conditions met
+  [PASS] Didymos 1983: all conditions met
+  [PASS] same outcome for every asteroid with the rounded times in the list of the archive
+  [PASS] distance of the two images, measured/computed: 21.7/22.7, 19.0/19.8, 5.8/5.8, 7.0/7.5 arcsec
+  [PASS] Table 1, signal: 14.7 24.3 14.0 38.5 19.0 27.9 13.8 18.4 20.0
+  [PASS] Table 1, other years: -0.1 0.4 1.2 1.7 1.0 0.9 1.5 0.7 1.3
+  [PASS] Table 1, star (arcsec): 15.1 30.0 12.1 13.1 10.6 14.4 24.4 19.5 25.6
+  [PASS] Table 1, length, orbit (arcsec): 30.7 6.1 27.2 7.1 7.0 1.9 10.7 2.1 25.3
+  [PASS] Table 1, length, image: 30.5 5.8 29.2 7.4 6.9 11.7 22.7
+  [PASS] Table 1, error of the length: 1.7 0.5 1.5 0.3 0.5 0.9 0.7
+  [PASS] Table 1, direction, orbit (deg): 263 263 249 249 200 200 185 185 290
+  [PASS] Table 1, direction, image: 264 267 248 253 179 188 289
+  [PASS] Table 1, error of the direction: 1 4 2 3 3 6 1
+  [PASS] Table 1, V, orbit: 17.7 17.7 17.9 17.9 18.0 18.0 18.3 18.3 17.4
+  [PASS] Table 1, V, image: 17.4 17.3 18.2 17.6 17.6 17.6 18.5 18.2 17.4
+  [PASS] 4 trails longer than 10 arcsec: length within 0.1 of the computed one, direction within 4 deg
+  [PASS] E9: Leucus turned by -21 deg, 7 numbered asteroids with trails below 8 arcsec by -8 to -57 deg
+  [PASS] measured and computed V differ by at most 0.4 mag, errors 0.1 to 0.4 mag
+  [PASS] Table 2, (13294) Rockox, 28 November 1951, 44.0 years before the earliest listed observation
+  [PASS] Table 2, E425: 50 min, 05:35:00, 02 54 34.97, +17 29 25.9
+  [PASS] Table 2, O425: 10 min, 04:58:00, 02 54 36.48, +17 29 28.7
+  [PASS] Table 2, (13294) Rockox, 8 September 1954, 41.2 years before the earliest listed observation
+  [PASS] Table 2, E1206: 50 min, 09:19:00, 00 46 08.35, -02 45 56.9
+  [PASS] Table 2, O1206: 13 min, 09:55:30, 00 46 07.17, -02 46 03.8
+  [PASS] Table 2, (11351) Leucus, 19 November 1949, 32.7 years before the earliest listed observation
+  [PASS] Table 2, E9: 45 min, 03:47:30, 00 04 04.31, +12 45 58.1
+  [PASS] Table 2, O10: 12 min, 03:10:00, 00 04 04.44, +12 46 03.6
+  [PASS] Table 2, (59980) Moza, 8 August 1951, 32.1 years before the earliest listed observation
+  [PASS] Table 2, E314: 50 min, 10:19:00, 00 33 58.98, -04 08 19.6
+  [PASS] Table 2, O314: 10 min, 09:44:00, 00 33 59.01, -04 08 12.6
+  [PASS] Table 2, (65803) Didymos, 14 January 1983, 13.2 years before the earliest listed observation
+  [PASS] Table 2, ST416: 20 min, 09:22:00, 08 48 27.61, +26 30 01.4
+  [PASS] Table 2, along (arcsec): -1.15 -0.12 0.55 -0.33 -0.40 -0.38 -0.39 0.03 -0.63
+  [PASS] Table 2, error along: 1.20 0.25 0.77 0.31 0.42 0.22 0.62 0.45 0.63
+  [PASS] Table 2, across (arcsec): 0.01 -0.16 0.01 -0.07 0.23 0.14 -0.02 -0.19 -0.15
+  [PASS] Table 2, error across: 0.24 0.14 0.30 0.10 0.28 0.17 0.30 0.24 0.11
+  [PASS] errors from 42 to 55 artificial trails for each picture
+  [PASS] offsets in Table 2 at most 1.7 times their errors
+  [PASS] largest distance from the computed place in each night: 1.15, 0.55, 0.46, 0.39, 0.65 arcsec
+  [PASS] data/positions.csv holds these results in 12 rows
+
+Section 5. Single cases and other explanations
+  [PASS] Rockox 1951: red image 2.75 arcsec behind the blue, 3.00 with the archive's times, 1.0 in Table 2
+  [PASS] signal computed at each place itself: Rockox 1951 1.0 arcsec, the other pairs at most 0.8 arcsec
+  [PASS] Rockox 1951: signal on the red plate above 0.99 of its peak over 3.1 arcsec
+  [PASS] Rockox 1951: second half has 0.68 of the light of the first, numbered asteroids 0.86 to 1.26
+  [PASS] 6 of 42 artificial trails that dim by 0.55 mag are as uneven, their mean offset is -0.84 arcsec
+  [PASS] Rockox 1954: 0.6 mag fainter on the red plate than on the blue one
+  [PASS] recorded: without the test of the shape 18 of about 33,000 places on ST416 pass
+  [PASS] Didymos: the trail lowers the squared residuals 2.7 times as much as a point or a turned one
+  [PASS] Didymos: 11 numbered asteroids have 0.89 +- 0.04 of the computed length, as after 18 min; Didymos
+         0.90
+  [PASS] Didymos: second half has 0.87 of the light of the first, 3 of 45 artificial trails are as uneven
+  [PASS] recorded: orbits of Didymos with the drift by sunlight -1.5 and -1.5 arcsec from solution 240
+  [PASS] Didymos: image -0.63 arcsec from solution 240, 0.85 and 0.84 arcsec from the others
+  [PASS] Didymos: with the clock offset of the numbered asteroids taken out -1.05, 0.43 and 0.42 arcsec
+  [PASS] Ghaf 1954: V 18.8 on the blue plate, computed 18.7, 0.3 arcsec from the computed place
+  [PASS] Ghaf 1954: not accepted, since a trail turned by 135 deg fits better
+  [PASS] Ghaf 1954: signal 9.8, -0.4 in 1995, image turned by -43 deg, 10 numbered asteroids there by -1 to
+         -79 deg
+  [PASS] numbered asteroids there: rejected 0 of 6 brighter than V 19 and 3 of 4 others, signals 4.7 to 5.8
+  [PASS] Leucus 1953: star of red magnitude 20.2 at 1.7 arcsec from the path
+  [PASS] Leucus 1953: signals as required, both paths clear without this star
+  [PASS] sources too faint for the plates within 10 arcsec of a path: E425, E314, O314, ST416
+  [PASS] nearest to Didymos 5.6 arcsec, to Rockox (E425) 5.8, to Moza (O314) 8.8, red magnitude 20.8 to 21.2
+  [PASS] SkyBoT, for 7 of the nine plates: next known asteroid 94 arcsec away, V 22.4
+  [PASS] width of the images 0.65 to 0.87 of that of the stars, medians of the numbered asteroids 0.74 to 0.99
+  [PASS] recorded: 13,121 separate blank places on ST416, 0 pass
+  [PASS] recorded: the rule of the search accepts a looped mark on ST416 at 5 of 727 places around it
+
+Section 6. Limits
+  [PASS] three standard deviations of the orbits: Rockox 0.03, Leucus 0.14, Moza 0.05, Didymos 0.045 arcsec
+  [PASS] for Rockox, Leucus and Moza less than the errors measured here
+
+88 of 88 checks passed

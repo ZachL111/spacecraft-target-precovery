@@ -1,0 +1,4 @@
+orbit,observations_used,drift_by_sunlight,place_along_motion_arcsec,source
+JPL solution 240,since September 2022,no,0.00,"JPL Horizons, the orbit used here"
+JPL solution 204,1996 to January 2023,yes,-1.48,"JPL Horizons; described by Makadia et al. 2024, doi:10.3847/PSJ/ad1bce"
+Makadia et al. 2026,1996 to 2025,yes,-1.47,"orbit of table S1 of doi:10.1126/sciadv.aea4259, entered in JPL Horizons"

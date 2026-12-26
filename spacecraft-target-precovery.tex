@@ -1,0 +1,544 @@
+% Compile twice with pdfLaTeX or once with Tectonic. All references are embedded below.
+\documentclass[11pt,letterpaper,twoside]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,textwidth=6.26in,textheight=8.75in,centering,
+            headheight=14pt,headsep=18pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{23,55,87}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+    pdfauthor={Zachary J. Lewis},
+    pdftitle={Palomar precoveries of four spacecraft target asteroids},
+    pdfsubject={Asteroids and photographic sky surveys},
+    pdfkeywords={asteroid, precovery, Palomar Observatory Sky Survey, Rockox, Leucus, Moza, Didymos}]{hyperref}
+\urlstyle{same}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{2.0em}
+\clubpenalty=10000
+\widowpenalty=9000
+\displaywidowpenalty=6000
+\raggedbottom
+\setlength{\belowcaptionskip}{5pt}
+\setlength{\tabcolsep}{5pt}
+
+\theoremstyle{definition}
+\newtheorem{result}{Result}[section]
+\newcommand{\degr}{^\circ}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\makeatletter
+\def\ps@paper{%
+ \def\@oddhead{\normalfont\small\color{ink}\hfil
+    \textsc{Palomar precoveries of four spacecraft targets}\hfil\llap{\thepage}}%
+ \def\@evenhead{\normalfont\small\color{ink}\rlap{\thepage}\hfil
+    \textsc{Zachary J. Lewis}\hfil}%
+ \let\@oddfoot\@empty\let\@evenfoot\@empty}
+\makeatother
+\pagestyle{paper}
+
+\begin{document}
+
+\thispagestyle{plain}
+\begin{center}
+  {\color{ink}\LARGE\bfseries Palomar Precoveries of Four\\[3pt]
+      Spacecraft Target Asteroids\par}
+  \vspace{1em}
+  {\large Zachary J. Lewis\par}
+  \vspace{.3em}
+  {\small Independent researcher\quad
+     \href{mailto:zachthinksmedia@gmail.com}{\texttt{zachthinksmedia@gmail.com}}\par}
+  \vspace{.65em}
+  {\small December 2026\par}
+\end{center}
+
+\begin{abstract}
+We computed where 49 asteroids that spacecraft have visited, are to visit or were proposed
+to visit stood on the plates of the Digitized Sky Survey. Five should show on plates more
+than ten years older than their earliest observations listed by the Minor Planet Center.
+Four were found on Palomar plates 13 to 44 years older than these, (13294) Rockox on 28
+November 1951 and 8 September 1954, (11351) Leucus on 19 November 1949, (59980) Moza on 8
+August 1951 and (65803) Didymos on 14 January 1983. An image at the place of (88055) Ghaf
+failed our rule. The four lie within 1.2~arcsec of the computed places and agree in
+brightness within 0.4~mag. Rockox, Leucus and Moza are on a red and a blue plate of each
+night, at places 6 to 22~arcsec apart that fit the motion. Didymos, on a single plate with a
+flaw that deceives the rule, is the least secure case. On these plates the rule accepts all
+43 known asteroids tested, which had served to develop it, and none of 45,090 separate blank
+places. The positions, with errors of 0.2 to 1.2~arcsec along the motion, add little to
+present orbits.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+The photographic sky surveys of the last century recorded everything in their fields that
+was bright enough, including asteroids discovered much later. The first Palomar Observatory
+Sky Survey covered the sky north of declination $-33\degr$ between 1949 and 1958 with 937
+pairs of plates, one sensitive to red and one to blue light, exposed in succession
+\cite{palomar1960}. Scans of these plates and of later surveys are public as the Digitized
+Sky Survey \cite{dss} in the archive of the Space Telescope Science Institute, called the
+archive below. The telescope followed the stars, so that an asteroid drew a short trail
+during a red exposure of usually 45 or 50~minutes. Where its orbit is well known, its place
+on the plate can be computed to a fraction of an arcsecond. An image older than the earliest
+listed observation is called a precovery.
+
+We looked for such images of asteroids to which spacecraft go. The Emirates Mission to the
+Asteroid Belt is to pass (13294) Rockox in January 2031 and (59980) Moza in August 2033
+\cite{erasmus2026}. The Lucy spacecraft is to pass (11351) Leucus, one of the Trojan
+asteroids that share the orbit of Jupiter, in 2028 \cite{levison2021}. (65803) Didymos is
+the double asteroid whose smaller member was hit by the DART spacecraft in 2022 and which
+the Hera spacecraft reached in 2026 \cite{esa2026}.
+
+\begin{result}\label{res:main}
+Rockox, Leucus, Moza and Didymos are on Palomar plates 13 to 44 years older than their
+earliest observations listed by the Minor Planet Center \cite{mpc}. The nine images agree
+with the orbits in place and brightness, and the longer trails also in direction and, within
+about a tenth, in length.
+\end{result}
+
+\paragraph{Earlier work.} Finding known asteroids on old plates is routine, and at least
+three of our four pairs of plates were measured long ago. The Minor Planet Circulars of 1992
+to 1994 give positions of 8, 15 and 24 asteroids on the pairs of 1949, August 1951 and
+November 1951, nearly all reported by E.~Bowell of the Lowell Observatory \cite{mpc1994}.
+Two of our 49 asteroids are among them, (4015) Wilson-Harrington on the pair with Leucus and
+(2867) Steins on that with Rockox. Orus and Polymele, two other targets of Lucy, were
+measured on Palomar plates of 1951 by A.~Lowe and G.~Billings and published in 2000
+\cite{mps2000}. Solano et al.\ \cite{solano2022} matched 189 sources on the red plates of
+the first Palomar survey with known asteroids and show one of them, 1998 XR77. Rockox,
+Leucus or Moza may be among the others. Hill \cite{hill2026} published corrected dates of
+the red plates and measured other asteroids on two of those used here. A public program by
+Stinga \cite{stinga2026} searches the same scans for known objects and also fits their
+trails on the red and the blue plate of a night. Larger programmes have traced near-Earth
+asteroids in this way \cite{boattini2001,perlbarg2023}. As far as we could read them,
+neither the lists of the Minor Planet Center nor the works cited report Rockox, Leucus, Moza
+or Didymos on the plates used here.
+
+\section{Asteroids and plates}\label{sec:plates}
+
+With the Horizons system of the Jet Propulsion Laboratory \cite{horizons} we computed the
+places of 49 asteroids that spacecraft have visited, are to visit or were proposed to visit,
+as seen from Palomar, and their magnitudes $V$, a measure of the brightness in yellow-green
+light. Five of them, the four named above and (88055) Ghaf, another target of the Emirates
+mission, were bright enough to show on plates taken more than ten years before their
+earliest listed observation. For each we searched the oldest night, and for Rockox one more
+of 1954. The search left out three plates with a star close to the path
+(Section~\ref{sec:cases}) and eleven further ones, named in
+\code{data/asteroids\_compared.csv}, that should show Rockox, Moza, Ghaf or (132524) APL,
+the last about a month before its earliest listed observation. Two of the eleven, looked at
+later, show trails that fit Rockox on 19 March 1990 (SJ03114), one day after the archive's
+date, and Moza on 13 July 1983 (J8660), whose time in the archive is the middle of the
+exposure. We did not apply the rule of Section~\ref{sec:search} to them and do not count
+them. The other asteroids are on no older plate with a usable date or were too faint for a
+clear image.
+
+The red plates of the first survey are named E and the blue ones O, each with its number.
+For this survey we take night, start and length of each exposure from the catalogue of 1960
+\cite{palomar1960}, which gives Pacific Standard Time, eight hours behind universal time
+(UT). The plate list of the archive has the same starting times within 12~s, but for Rockox,
+Moza and Ghaf its date is one day early. Hill and Omps have corrected such errors before us
+\cite{hill2026,omps2026}, and the circulars of 1992 to 1994 already give the right middles
+of the exposures for our pairs of 1949 and 1951 \cite{mpc1994}. The plate of Didymos, ST416,
+belongs to the later Palomar Quick-V survey \cite{dss}, for which we have only the list of
+the archive. Its time of 09:22~UT is the middle of the exposure of 20~min, as the asteroids
+on the plate show.
+
+As a check we dated the plates with other asteroids that carry a permanent number and have
+well known orbits, here called the numbered asteroids. On each of the nine plates with an
+image, 7 to 11 of them stand where they should on the adopted night, whereas one day earlier
+or later the targets would have been 4 to 30~arcmin from the places searched. The asteroids
+confirm the recorded times within 0.55~min, except on E314, where they moved slowly and
+place the exposure $1.8\pm0.8$~min earlier. We corrected no time and count the offsets as
+errors.
+
+The numbers in this paper come from cut-outs of 10~arcmin around the targets and of 3~arcmin
+around the numbered asteroids. The search used larger ones. Their pixels are 1.0 or
+1.7~arcsec wide. Places around the four asteroids are tied to 30 to 71 stars of Gaia Data
+Release~3 \cite{gaia2016,gaia2023}, moved to the date of the plate with their proper
+motions. Their scatter about a linear solution is 0.08 to 0.17~arcsec per coordinate, and
+those measured again in the cut-outs have mean offsets of at most 0.08~arcsec.
+
+\section{Search}\label{sec:search}
+
+Each picture was filtered with the expected image, that of a star drawn out along the
+computed path. The result, divided by its scatter over the picture (1.48 times the median
+deviation), is called the signal. The rule for accepting an image was fixed before any
+picture of a target was opened and not changed later. Within 3.5~arcsec along and 2.0~arcsec
+across the motion from the computed place, the signal must reach 5 on the red and 4 on the
+blue plate, or 6 on a single plate. The displacements of the strongest signal on the two
+plates must agree within 3.0~arcsec along and 1.5~arcsec across. On single plates, and where
+the red trail is 10~arcsec or longer, the computed trail must fit the picture better than a
+point and better than the same trail turned by $45\degr$, $90\degr$ or $135\degr$ (the shape
+test). In another year the signal at the same place must be below 5 and less than half as
+strong. The brightness, in the search taken from the signal, must agree within 1.0~mag. No
+star in the lists of Gaia and Pan-STARRS \cite{chambers2016} that could show on the plate
+may lie within 5~arcsec of the path, or more for stars brighter than magnitude 18.
+
+The rule was developed on fields without a target. The limits on signal and agreement gave
+no false image at about 90,000 places, but a trial run around numbered asteroids gave two, a
+linear flaw on E425 in line with a compact mark on O425, and the halo of a star of magnitude
+16. We then added the shape test, the comparison of the blue image with another year, the
+limit on its brightness and the wider star margins, and tested fields around numbered
+asteroids too. The first form of the shape test compared signals and rejected bright
+numbered asteroids. We replaced it by the comparison of fits given above, and restricted
+this for pairs of plates to longer trails because it had rejected 6 of 10 numbered asteroids
+on E9. For single plates the least signal was lowered from 7 to 6, since neither value gave
+a false image at about 30,000 places. That the rule was fixed before the search can be shown
+only by our own dated files.
+
+On the nine plates the complete rule accepts all 43 numbered asteroids whose paths are clear
+of stars, and their brightness agrees with the computed one within 0.6~mag. Since they had
+also served to develop the rule, this is no independent test. As blank places we take those
+that keep the same margins from catalogued stars. The rule accepts none of 45,090 such
+places in 97 fields of the same plates, on grids without overlap, and none of 2152 places in
+the pictures of the targets, more than 1~arcmin from the asteroid. It does accept a flaw
+beyond the area counted (Section~\ref{sec:cases}). The two false images of the trial run had
+appeared around numbered asteroids, where 57 of the 97 fields lie. The other 40, near the
+targets, hold 30,657 places, at least 3357 for each night. A rule that accepts 1 in 1100
+blank places would have shown at least one in 19 of 20 such tests with 3357 places. With
+this as the upper limit, the chance of any accidental identification in the five nights is
+below 1 in 220.
+
+\section{Results}\label{sec:results}
+
+Rockox was found on both nights, and Leucus, Moza and Didymos on one night each
+(Figure~\ref{fig:plates}). All conditions are met, with signals of at least 13.8 where 4 to
+6 are required. In the search we used the rounded times of the archive's list. Those of the
+catalogue, used here, give the same outcome for each of the five asteroids. On the pairs of
+plates the two images are 21.7~arcsec (Rockox 1951), 19.0~arcsec (Rockox 1954), 5.8~arcsec
+(Leucus) and 7.0~arcsec (Moza) apart, where the motion between the exposures requires 22.7,
+19.8, 5.8 and 7.5~arcsec. A star or galaxy would stand at the same place on both plates, and
+a flaw would be on one of them only.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/plates.pdf}
+\caption{The places of the four asteroids on the plates, 64~arcsec wide, north up, east left. The lines lie 5~arcsec from the computed path. The lower row, and for Didymos also the middle one, shows the same place in another year. The compact mark left of the image on O1206 is on this plate only and is no known asteroid. Images: Digitized Sky Survey, \copyright\ Association of Universities for Research
+in Astronomy, Inc.\ (E, O, ST), California Institute of Technology (SF) and Anglo-Australian
+Observatory Board (OR). Images and figure: \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{CC BY-NC-SA 4.0}.}
+\label{fig:plates}
+\end{figure}
+
+Table~\ref{tab:trails} compares the images with what the orbits require. Lengths and
+directions come from a fit with both free, for trails above 5~arcsec. The four trails longer
+than 10~arcsec have the computed direction within $4\degr$ and the computed length within
+about a tenth. The short trail of Leucus on E9 is turned by $21\degr$, but the seven
+numbered asteroids with trails below 8~arcsec on this plate are turned in the same sense by
+$8\degr$ to $57\degr$, so the cause lies in the plate. The magnitudes come from the light of
+the trails and a line with free slope through the numbered asteroids. With errors of 0.1 to
+0.4~mag they differ from the computed ones by at most 0.4~mag.
+
+\begin{table}[t]
+\centering
+\caption{The nine images. Other years: largest signal at the same place in other years. Star: nearest one that could show. Lengths and distances in arcsec, directions from north to east.}
+\label{tab:trails}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llrrrrrrrrr@{}}
+\toprule
+ & & & Other & & \multicolumn{2}{c}{Length} & \multicolumn{2}{c}{Direction} & \multicolumn{2}{c}{$V$}\\
+\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(l){10-11}
+Asteroid & Plate & Signal & years & Star & orbit & image & orbit & image & orbit & image\\
+\midrule
+Rockox  & E425  & 14.7 & $-0.1$ & 15.1 & 30.7 & $30.5\pm1.7$ & $263\degr$ & $264\degr\pm1\degr$ & 17.7 & 17.4\\
+        & O425  & 24.3 & 0.4    & 30.0 &  6.1 & $ 5.8\pm0.5$ & $263\degr$ & $267\degr\pm4\degr$ & 17.7 & 17.3\\
+        & E1206 & 14.0 & 1.2    & 12.1 & 27.2 & $29.2\pm1.5$ & $249\degr$ & $248\degr\pm2\degr$ & 17.9 & 18.2\\
+        & O1206 & 38.5 & 1.7    & 13.1 &  7.1 & $ 7.4\pm0.3$ & $249\degr$ & $253\degr\pm3\degr$ & 17.9 & 17.6\\
+Leucus  & E9    & 19.0 & 1.0    & 10.6 &  7.0 & $ 6.9\pm0.5$ & $200\degr$ & $179\degr\pm3\degr$ & 18.0 & 17.6\\
+        & O10   & 27.9 & 0.9    & 14.4 &  1.9 &              & $200\degr$ &                      & 18.0 & 17.6\\
+Moza    & E314  & 13.8 & 1.5    & 24.4 & 10.7 & $11.7\pm0.9$ & $185\degr$ & $188\degr\pm6\degr$ & 18.3 & 18.5\\
+        & O314  & 18.4 & 0.7    & 19.5 &  2.1 &              & $185\degr$ &                      & 18.3 & 18.2\\
+Didymos & ST416 & 20.0 & 1.3    & 25.6 & 25.3 & $22.7\pm0.7$ & $290\degr$ & $289\degr\pm1\degr$ & 17.4 & 17.4\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{Positions (J2000) at mid-exposure. Along, across: offset in arcsec from the computed place, positive ahead and to the right. More in \code{data/positions.csv}.}
+\label{tab:positions}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Plate & Exposure & Middle (UT) & Right ascension & Declination & Along & Across\\
+\midrule
+\multicolumn{7}{@{}l}{(13294) Rockox, 28 November 1951, 44.0 years before the earliest listed observation}\\
+E425  & 50 min & 05:35:00 & 02 54 34.97 & $+$17 29 25.9 & $-1.15\pm1.20$ & $0.01\pm0.24$\\
+O425  & 10 min & 04:58:00 & 02 54 36.48 & $+$17 29 28.7 & $-0.12\pm0.25$ & $-0.16\pm0.14$\\
+\addlinespace[3pt]
+\multicolumn{7}{@{}l}{(13294) Rockox, 8 September 1954, 41.2 years before the earliest listed observation}\\
+E1206 & 50 min & 09:19:00 & 00 46 08.35 & $-$02 45 56.9 & $0.55\pm0.77$  & $0.01\pm0.30$\\
+O1206 & 13 min & 09:55:30 & 00 46 07.17 & $-$02 46 03.8 & $-0.33\pm0.31$ & $-0.07\pm0.10$\\
+\addlinespace[3pt]
+\multicolumn{7}{@{}l}{(11351) Leucus, 19 November 1949, 32.7 years before the earliest listed observation}\\
+E9    & 45 min & 03:47:30 & 00 04 04.31 & $+$12 45 58.1 & $-0.40\pm0.42$ & $0.23\pm0.28$\\
+O10   & 12 min & 03:10:00 & 00 04 04.44 & $+$12 46 03.6 & $-0.38\pm0.22$ & $0.14\pm0.17$\\
+\addlinespace[3pt]
+\multicolumn{7}{@{}l}{(59980) Moza, 8 August 1951, 32.1 years before the earliest listed observation}\\
+E314  & 50 min & 10:19:00 & 00 33 58.98 & $-$04 08 19.6 & $-0.39\pm0.62$ & $-0.02\pm0.30$\\
+O314  & 10 min & 09:44:00 & 00 33 59.01 & $-$04 08 12.6 & $0.03\pm0.45$  & $-0.19\pm0.24$\\
+\addlinespace[3pt]
+\multicolumn{7}{@{}l}{(65803) Didymos, 14 January 1983, 13.2 years before the earliest listed observation}\\
+ST416 & 20 min & 09:22:00 & 08 48 27.61 & $+$26 30 01.4 & $-0.63\pm0.63$ & $-0.15\pm0.11$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:positions} gives the positions, from a fit with the computed length and
+direction. To find their errors we added 42 to 55 artificial trails of the same brightness
+to blank parts of each picture, on E425 with the fading of Section~\ref{sec:cases}, and
+measured them in the same way. The errors combine their scatter with that of the numbered
+asteroids and, along the motion, with the distance covered during the clock offset. The
+offsets are at most 1.7 times their errors.
+
+\section{Single cases and other explanations}\label{sec:cases}
+
+\paragraph{Rockox.} The night of 1951 only just met the rule. Relative to the computed
+places, the strongest signal on the red plate lies 2.75~arcsec behind that on the blue one,
+where 3.0~arcsec is the limit. With the rounded times used in the search it was 3.00~arcsec,
+exactly the limit. Most of this comes from the search itself. It interpolates the signal
+between pixels 1.7~arcsec wide, and along this trail the signal is so flat that it keeps
+0.99 of its peak over 3.1~arcsec. If it is computed at each trial place, the difference is
+1.0~arcsec, as in the fit of Table~\ref{tab:positions}, and at most 0.8~arcsec on the other
+pairs. We found this after the search and left the rule as it was. The second half of the
+red trail has 0.68 of the light of the first, against 0.86 to 1.26 for the seven numbered
+asteroids on the plate. Rockox turns once in 3.243~h and varies by up to 0.55~mag with two
+maxima per turn \cite{erasmus2026}, so that an exposure of 50~min can run from maximum to
+minimum. Of 42 artificial trails that dim by this amount 6 are as uneven, and the 42 are
+placed 0.84~arcsec too far back on average. Such a fading is plausible but not proved.
+Without this night the earliest image of Rockox is that of 1954, 41.2~years before the
+earliest listed observation. There the red image is 0.6~mag fainter than the blue one, which
+rotation may explain in part.
+
+\paragraph{Didymos.} With a single plate the identification rests on place, brightness,
+length and direction together, and a compact flaw is the most obvious alternative. Without
+the shape test the rule would have accepted 18 of about 33,000 overlapping blank places on
+this plate, all of them such flaws. The image, however, is a trail, since the computed one
+lowers the squared residuals 2.7 times as much as a point or a turned trail does. It is
+22.7~arcsec long instead of 25.3~arcsec. The trails of the eleven numbered asteroids there
+are too short as well, with $0.89\pm0.04$ of the computed length against 0.90 for Didymos,
+as if the exposure had lasted 18 instead of 20~min. We made this comparison after the
+search. The second half of the trail has 0.87 of the light of the first, a loss reached by 3
+of 45 uniform artificial trails.
+
+The orbit in Horizons, solution 240, rests on observations since the impact of September
+2022 and leaves out the slow drift caused by sunlight, the Yarkovsky effect. Two orbits that
+include it, the earlier solution 204 and that of Makadia et al.\ \cite{makadia2026}, place
+Didymos 1.5~arcsec further back in January 1983. The image lies 0.63~arcsec behind the first
+place and 0.85 and 0.84~arcsec ahead of the others. With the clock offset of the numbered
+asteroids taken out, these distances are 1.05, 0.43 and 0.42~arcsec. All three orbits
+support the identification, but the formal error given by Horizons, 0.045~arcsec at three
+standard deviations, is far too small.
+
+\paragraph{Ghaf, and Leucus in 1953.} Ghaf should have $V=18.7$ on the blue plate O1163 of 4
+August 1954. An image of $V=18.8$ with a signal of 9.8 lies 0.3~arcsec from the computed
+place and is missing in 1995. It is turned by $43\degr$ from the computed direction and
+rejected because a turned trail fits it better. The ten numbered asteroids there are turned
+in the same sense, by $1\degr$ to $79\degr$. The six brighter than $V=19.0$ are accepted,
+and three of the four fainter ones are rejected, with signals of 4.7 to 5.8. The image may
+therefore show Ghaf, but we do not count it. The red plate had been excluded because a
+brighter star covers part of the path. Opened after the search, it shows a faint excess of
+light along the path beside this star, from which we claim nothing. The plates of 9 January
+1953, where Leucus is plain, were likewise excluded beforehand because of a star of red
+magnitude 20.2 at 1.7~arcsec from the path.
+
+\paragraph{Stars, asteroids and flaws.} The nearest catalogued star that could show on a
+plate is 10.6~arcsec from the path. Pan-STARRS has fainter sources, of red magnitude 20.8 to
+21.2, at 5.6~arcsec from the path of Didymos, 5.8~arcsec from that of Rockox on E425 and
+8.8~arcsec from that of Moza on O314, too faint for these plates. The nearest other asteroid
+known to the SkyBoT service of the Paris Observatory \cite{skybot}, which answered for seven
+of the nine plates and thus for every night, was 94~arcsec away and of magnitude 22.4. The
+first survey was scanned from glass copies, and Hambly and Blair \cite{hambly2024} argued
+that flaws of such copies look like stars with sharper profiles. The images found here have
+0.65 to 0.87 of the width of the stars, but the numbered asteroids are similar, with medians
+of 0.74 to 0.99. A single flaw cannot produce the images on both plates of a night. For
+Didymos none of the 13,121 separate blank places on its plate was accepted, but the rule can
+be deceived there. A looped mark $2.2\degr$ east of Didymos, probably a fibre, is missing in
+other years and lies just outside the area counted. The rule as used in the search accepts
+it at 5 of 727 overlapping places around it. With a fitted brightness, as in
+Table~\ref{tab:trails}, it is 1.1 to 1.5~mag too faint. A straight flaw with the place,
+length, direction and brightness of Didymos remains very unlikely.
+
+\section{Limitations}\label{sec:limits}
+\enlargethispage{\baselineskip}
+
+The images extend the record by 13 to 44 years but add little to the orbits. The formal
+errors of the computed places, at three standard deviations 0.03 to 0.14~arcsec for Rockox,
+Leucus and Moza, are smaller than ours.
+
+Two of the four lists of observations begin with old plates. The observation of Moza of
+1~October 1983 was measured on a scan of the same archive and published in 2023, and those
+of Leucus of 25 July 1982 come from Siding Spring in Australia \cite{mpc}. Plates of other
+archives may hold still older images. Our search for earlier reports has gaps, since we
+found no list of the 189 asteroids of Solano et al.\ and could not open the full texts of
+two of the works cited \cite{boattini2001,perlbarg2023}. Nor are the lists of the Minor
+Planet Center complete. They lack positions that the table of Perlbarg et al.\ gives for two
+of our 49 asteroids, (99942) Apophis in 1989 and (175706) 1996~FG3 in 1985.
+
+The original plates of the first survey are kept by the Carnegie Observatories
+\cite{hambly2024}. A trail that is missing in the original emulsion would refute the
+identification. The most useful test would be that of ST416, but we do not know where its
+original is kept.
+
+\section{Data and verification}\label{sec:verification}
+
+The program \code{verify.py} recomputes the numbers in this paper from the files in
+\code{data/} and compares them with the printed values. It measures the images, the numbered
+asteroids, the artificial trails and 2152 of the blank places from the cut-outs. The plate
+solutions, the other blank places, those around the looped mark, the tests made while the
+rule was developed and the comparison of the 49 asteroids with the plates are included as
+recorded values. The program does not cover the ephemerides, which are copied from Horizons,
+the red plate of Ghaf, the plates SJ03114 and J8660, and the search for earlier reports. The
+expected output is in \code{verification.txt}, and all files are at
+\href{https://github.com/ZachL111/spacecraft-target-precovery}{\mbox{github.com/ZachL111/spacecraft-target-precovery}}.
+
+\paragraph{Data and acknowledgements.} The Digitized Sky Survey was produced at the Space
+Telescope Science Institute under U.S.\ Government grant NAG W-2166. The images of these
+surveys are based on photographic data obtained using the Oschin Schmidt Telescope on
+Palomar Mountain and the UK Schmidt Telescope. The plates were processed into the present
+compressed digital form with the permission of these institutions. The National Geographic
+Society -- Palomar Observatory Sky Atlas (POSS-I) was made by the California Institute of
+Technology with grants from the National Geographic Society. This research has made use of
+data and/or services provided by the International Astronomical Union's Minor Planet Center.
+Sources, terms, details and further acknowledgements are in \code{data/README.md}.
+
+\section*{AI assistance and verification}
+
+This is an unrefereed preprint and has not undergone human peer review. Zachary J.\ Lewis is
+the sole author. The author credits Claude Opus 5.6 and Claude Fable 5.2 (Anthropic) as AI
+research assistants. AI tools helped find the images, write the analysis code and prepare
+the manuscript. The checks in \code{verify.py} cover the arithmetic and the stated
+comparisons, not the correctness of the source data.
+
+{\small
+\begin{thebibliography}{99}
+\bibitem{skybot}
+J.~Berthier et al.,
+\emph{SkyBoT, a new VO service to identify Solar System objects},
+in \emph{Astron.\ Data Anal.\ Softw.\ Syst.\ XV}, ASP Conf.\ Ser.\ \textbf{351} (2006), 367.
+\href{https://ssp.imcce.fr/webservices/skybot/}{ssp.imcce.fr/webservices/skybot}.
+
+\bibitem{boattini2001}
+A.~Boattini, G.~D'Abramo, G.~Forti, and R.~Gal,
+\emph{The Arcetri NEO Precovery Program},
+Astron.\ Astrophys.\ \textbf{375} (2001), 293--307.
+\href{https://doi.org/10.1051/0004-6361:20010825}{doi:10.1051/0004-6361:20010825}.
+
+\bibitem{chambers2016}
+K.~C. Chambers et al.,
+\emph{The Pan-STARRS1 Surveys},
+\href{https://arxiv.org/abs/1612.05560}{arXiv:1612.05560} (2016).
+
+\bibitem{erasmus2026}
+N.~Erasmus et al.,
+\emph{Long-baseline ATLAS photometry of the seven main-belt asteroid targets of the Emirates Mission to the Asteroid Belt},
+Open J.\ Astrophys.\ \textbf{9} (2026), 177175.
+\href{https://doi.org/10.33232/001c.177175}{doi:10.33232/\allowbreak 001c.177175}.
+
+\bibitem{esa2026}
+European Space Agency,
+\emph{Hera spacecraft in `rectangular orbit' around target asteroids}, 11 November 2026.
+\href{https://www.esa.int/articles/hera-spacecraft-in-rectangular-orbit-around-target-asteroids}{esa.int/articles}.
+
+\bibitem{gaia2016}
+Gaia Collaboration, T.~Prusti et al.,
+\emph{The Gaia mission},
+Astron.\ Astrophys.\ \textbf{595} (2016), A1.
+\href{https://doi.org/10.1051/0004-6361/201629272}{doi:10.1051/0004-6361/201629272}.
+
+\bibitem{gaia2023}
+Gaia Collaboration, A.~Vallenari et al.,
+\emph{Gaia Data Release 3. Summary of the content and survey properties},
+Astron.\ Astrophys.\ \textbf{674} (2023), A1.
+\href{https://doi.org/10.1051/0004-6361/202243940}{doi:10.1051/0004-6361/202243940}.
+
+\bibitem{horizons}
+J.~D. Giorgini and JPL Solar System Dynamics Group,
+\emph{NASA/JPL Horizons On-Line Ephemeris System},
+\href{https://ssd.jpl.nasa.gov/horizons/}{ssd.jpl.nasa.gov/horizons}, data retrieved 24 December 2026.
+
+\bibitem{hambly2024}
+N.~C. Hambly and A.~Blair,
+\emph{On the nature of apparent transient sources on the National Geographic Society--Palomar Observatory Sky Survey glass copy plates},
+RAS Tech.\ Instrum.\ \textbf{3} (2024), 73--79.
+\href{https://doi.org/10.1093/rasti/rzae004}{doi:10.1093/rasti/rzae004}.
+
+\bibitem{hill2026}
+D.~Hill,
+\emph{POSS Transients Re-examined: a re-analysis of the VASCO POSS-I transient results},
+version 1.4, Zenodo (2026).
+\href{https://doi.org/10.5281/zenodo.23677262}{doi:10.5281/zenodo.23677262}.
+
+\bibitem{levison2021}
+H.~F. Levison et al.,
+\emph{Lucy Mission to the Trojan Asteroids: Science Goals},
+Planet.\ Sci.\ J.\ \textbf{2} (2021), 171.
+\href{https://doi.org/10.3847/PSJ/abf840}{doi:10.3847/PSJ/abf840}.
+
+\bibitem{makadia2026}
+R.~Makadia et al.,
+\emph{Direct detection of an asteroid's heliocentric deflection: The Didymos system after DART},
+Sci.\ Adv.\ \textbf{12} (2026), eaea4259.
+\href{https://doi.org/10.1126/sciadv.aea4259}{doi:10.1126/sciadv.aea4259}.
+
+\bibitem{mpc}
+Minor Planet Center,
+\emph{Observations API}, lists of the observations of (11351), (13294), (59980), (65803), and (88055),
+\href{https://data.minorplanetcenter.net/api/get-obs}{data.minorplanetcenter.net/api/get-obs}, read 24 December 2026.
+
+\bibitem{mpc1994}
+Minor Planet Center,
+\emph{The Minor Planet Circulars}, M.P.C.\ 20669 and 20697--20737 (12 September 1992),
+22543--22549 (30 September 1993), and 24293--24302 (18 December 1994).
+\href{https://www.minorplanetcenter.net/iau/ECS/MPCArchive/MPCArchive_TBL.html}{minorplanetcenter.\allowbreak net/\allowbreak iau/ECS/MPCArchive}.
+
+\bibitem{mps2000}
+Minor Planet Center,
+\emph{Minor Planets and Comets Supplement}, M.P.S.\ 13968 and 14044 (23 May 2000).
+\href{https://www.minorplanetcenter.net/iau/ECS/MPCArchive/2000/MPS_20000523.pdf}{minorplanetcenter.net/iau/ECS/MPCArchive/2000/MPS\_20000523.pdf}.
+
+\bibitem{omps2026}
+J.~Omps,
+\emph{Corrected exposure times for the POSS-I plates in the VASCO transient archive, with a within-plate Earth-shadow test},
+version 1.1, Zenodo (2026).
+\href{https://doi.org/10.5281/zenodo.23420179}{doi:10.5281/zenodo.23420179}.
+
+\bibitem{palomar1960}
+Palomar Observatory,
+\emph{National Geographic Society and Palomar Observatory Sky Survey Catalogue of Plates},
+National Geographic Society (1960), VizieR catalogue VI/25.
+\href{https://cdsarc.cds.unistra.fr/viz-bin/cat/VI/25}{cdsarc.cds.unistra.fr/viz-bin/cat/VI/25}.
+
+\bibitem{perlbarg2023}
+A.-C. Perlbarg, J.~Desmars, V.~Robert, and D.~Hestroffer,
+\emph{NAROO program. Precovery observations of potentially hazardous asteroids},
+Astron.\ Astrophys.\ \textbf{680} (2023), A41.
+\href{https://doi.org/10.1051/0004-6361/202347100}{doi:10.1051/0004-6361/202347100}.
+
+\bibitem{solano2022}
+E.~Solano, B.~Villarroel, and C.~Rodrigo,
+\emph{Discovering vanishing objects in POSS I red images using the Virtual Observatory},
+Mon.\ Not.\ R.\ Astron.\ Soc.\ \textbf{515} (2022), 1380--1391.
+\href{https://doi.org/10.1093/mnras/stac1552}{doi:10.1093/\allowbreak mnras/\allowbreak stac1552}.
+
+\bibitem{dss}
+Space Telescope Science Institute,
+\emph{The Digitized Sky Survey},
+\href{https://archive.stsci.edu/dss/index.html}{archive.stsci.edu/dss}, read 24 December 2026,
+with the list of its surveys,
+\href{https://gsss.stsci.edu/SkySurveys/Surveys.htm}{gsss.stsci.edu/SkySurveys/Surveys.htm}.
+
+\bibitem{stinga2026}
+S.~I. Stinga,
+\emph{dss-precovery: Precovery of Known Solar System Objects on Digitized Sky Survey Plates},
+version 1.3.0, Zenodo (2026).
+\href{https://doi.org/10.5281/zenodo.24623030}{doi:10.5281/zenodo.24623030}.
+
+\end{thebibliography}
+}
+
+\end{document}
